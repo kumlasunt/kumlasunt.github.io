@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费的短视频素材网站_无版权可商用短视频素材_短视频素材下载平台</title>
+<meta name="description" content="拾光素材是免费的短视频素材网站，提供无版权可商用的高清短视频素材下载，涵盖空镜、城市、自然、职场等分类，支持在线预览与标签筛选。">
+<meta name="keywords" content="免费的短视频素材网站,无版权短视频素材,短视频素材下载,免抠视频素材,可商用短视频素材">
+<link rel="canonical" href="https://www.shiguangsu.com/">
+<meta property="og:title" content="拾光素材_免费的短视频素材网站">
+<meta property="og:description" content="免费下载无版权可商用的高清短视频素材，支持标签筛选与在线预览。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "拾光素材",
+  "url": "https://www.shiguangsu.com/",
+  "description": "免费的短视频素材网站，提供无版权可商用的高清短视频素材下载服务。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.shiguangsu.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "拾光素材",
+    "url": "https://www.shiguangsu.com/",
+    "logo": "https://www.shiguangsu.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#12463f;
+  --brand-light:#3fa39c;
+  --accent:#e8a33d;
+  --ink:#1b2430;
+  --muted:#5d6b7a;
+  --line:#dfe6ec;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,70,63,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-dark);
+  color:#cfe6e3;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.topbar a:hover{color:#fff;text-decoration:underline;}
+
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* 导航 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;position:relative;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem;font-size:.95rem;}
+.nav-links a{
+  position:relative;padding:.25rem 0;color:var(--muted);font-weight:500;
+  transition:color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--brand-light);transition:width .25s;
+}
+.nav-links a:hover::after{width:100%;}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.45rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;border:none;transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px);}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--brand-dark);
+}
+
+/* HERO */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(63,163,156,.22),transparent 60%),
+    linear-gradient(160deg,#eef5f5 0%,#f8fbfb 60%,#ffffff 100%);
+  padding:3.5rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;}
+.badge{
+  display:inline-block;background:rgba(31,111,107,.1);color:var(--brand-dark);
+  border:1px solid rgba(31,111,107,.22);border-radius:999px;
+  padding:.24rem .85rem;font-size:.8rem;font-weight:600;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.3;margin:0 0 1rem;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin:.4rem 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:all .22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,107,.26);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--brand);}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.3;}
+.hero-stats div span{font-size:.82rem;color:var(--muted);}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);position:relative;background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+.hero-visual .play-tag{
+  position:absolute;left:14px;bottom:14px;background:rgba(18,70,63,.82);color:#fff;
+  font-size:.78rem;padding:.3rem .7rem;border-radius:999px;letter-spacing:.02em;
+}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;font-weight:800;}
+.sec-head p{color:var(--muted);margin:0;font-size:.95rem;}
+.kicker{color:var(--brand-light);font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;}
+
+/* 分类筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;font-weight:500;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge-tag{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+}
+.card-body{padding:.85rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{margin:0;font-size:1rem;font-weight:700;line-height:1.4;}
+.card-body .meta{font-size:.78rem;color:var(--muted);}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.4rem;
+}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;color:var(--muted);
+  font-size:.78rem;padding:.22rem .68rem;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b8801f;}
+.like-btn.liked{background:#fff4e2;border-color:var(--accent);color:#a86f14;font-weight:700;}
+.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:8px;color:var(--muted);
+  font-size:.78rem;padding:.22rem .55rem;transition:all .2s;
+}
+.fav-btn:hover{color:var(--brand);border-color:var(--brand-light);}
+.fav-btn.faved{background:rgba(31,111,107,.1);color:var(--brand);border-color:var(--brand);font-weight:700;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 亮点三列 */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.4rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.feature:hover{border-color:var(--brand-light);box-shadow:var(--shadow);}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(31,111,107,.1);color:var(--brand-dark);font-size:1.15rem;margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem;}
+.feature p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* 使用场景 */
+.scene-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.scene{
+  display:grid;grid-template-columns:130px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:box-shadow .25s;
+}
+.scene:hover{box-shadow:var(--shadow);}
+.scene img{width:100%;height:100%;object-fit:cover;}
+.scene-txt{padding:1rem 1.2rem 1.1rem .2rem;}
+.scene h3{margin:.2rem 0 .4rem;font-size:1rem;}
+.scene p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* 文案区 */
+.article-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:2rem 2.2rem;box-shadow:0 2px 10px rgba(18,70,63,.04);
+}
+.article-box p{color:#3c4956;font-size:.95rem;margin:0 0 1rem;}
+.article-box p:last-child{margin-bottom:0;}
+.article-box strong{color:var(--brand-dark);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-light);font-size:.9rem;}
+.faq-item.open .faq-q{color:var(--brand-dark);}
+.faq-item.open .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;color:var(--muted);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1rem;}
+
+/* 订阅 & 页脚 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#e9f4f3;border-radius:18px;padding:2.2rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;
+}
+.subscribe h2{margin:0 0 .4rem;color:#fff;font-size:1.3rem;}
+.subscribe p{margin:0;font-size:.9rem;color:#c9e3e0;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.62rem 1.1rem;font-size:.9rem;min-width:14rem;
+  outline:none;
+}
+.sub-form input::placeholder{color:#bcd9d6;}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.2);}
+.sub-form button{
+  background:var(--accent);color:#3a2600;border:none;border-radius:999px;
+  padding:.62rem 1.3rem;font-weight:700;font-size:.9rem;transition:transform .2s,filter .2s;
+}
+.sub-form button:hover{transform:translateY(-1px);filter:brightness(1.05);}
+
+footer.site-foot{background:#102a27;color:#9fbdb9;padding:2.6rem 0 1.4rem;margin-top:3rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h4{color:#e3f1ef;font-size:.95rem;margin:0 0 .8rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.86rem;}
+.foot-grid a:hover{color:#fff;text-decoration:underline;}
+.foot-about{font-size:.86rem;line-height:1.8;color:#8fada9;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12211f;color:#e8f3f1;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(3,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  .nav-links{
+    position:absolute;top:calc(100% + 1px);left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(18,70,63,.08);
+  }
+  .nav-links.open{max-height:340px;}
+  .nav-links a{padding:.85rem 1.1rem;border-bottom:1px solid var(--line);}
+  .nav-links a::after{display:none;}
+  .nav-cta{margin:.8rem 1.1rem;text-align:center;}
+  .cards{grid-template-columns:repeat(2,1fr);gap:.9rem;}
+  .features{grid-template-columns:1fr;}
+  .scene-grid{grid-template-columns:1fr;}
+  .article-box{padding:1.4rem 1.2rem;}
+  section{padding:2.4rem 0;}
+  .hero-stats{gap:1.4rem;}
+  .scene{grid-template-columns:100px 1fr;}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .sub-form input{min-width:100%;}
+  .sub-form{width:100%;}
+  .sub-form button{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+}
+:focus-visible{outline:3px solid rgba(232,163,61,.6);outline-offset:2px;border-radius:6px;}
+::selection{background:rgba(31,111,107,.18);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>拾光素材 · 免费的短视频素材网站，无版权可商用视频每日更新</span>
+    <span>更新日期：2026/12/24 ｜ <a href="#faq">常见问题</a></span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <div class="logo" aria-label="拾光素材 品牌标识">拾光素材</div>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#hot">热门素材</a>
+      <a href="#library">素材库</a>
+      <a href="#advantage">平台优势</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#guide">下载指南</a>
+      <a href="#faq">常见问题</a>
+      <button class="nav-cta" id="copyLink">复制本站链接</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="hot">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">★ 免费的短视频素材网站 · 全程无需注册</span>
+      <h1>免费的短视频素材网站，让每个创作者都能<em>零成本</em>剪辑出好片</h1>
+      <p class="lead">拾光素材汇集 12 万余条高清短视频素材，涵盖城市空镜、自然风光、职场办公、美食生活等常用题材，全部标注授权方式，支持在线预览、标签筛选与一键下载，适合短视频博主、品牌运营与高校创作团队使用。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">进入素材库</a>
+        <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12.6 万</strong><span>条可用短视频素材</span></div>
+        <div><strong>4K / 60fps</strong><span>最高规格画质可选</span></div>
+        <div><strong>100%</strong><span>页面标注授权状态</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="创作者使用电脑剪辑短视频素材的工作场景">
+      <span class="play-tag">▶ 城市空镜 · 4K 60fps</span>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Library</div>
+      <h2>短视频素材库：按题材与标签自由筛选</h2>
+      <p>点击标签即可实时筛选短视频素材，卡片支持点赞与收藏，收藏状态会保留在当前页面会话中，方便你边浏览边整理选题清单。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="素材分类筛选">
+      <button class="chip active" data-tag="all">全部素材</button>
+      <button class="chip" data-tag="city">城市空镜</button>
+      <button class="chip" data-tag="nature">自然风光</button>
+      <button class="chip" data-tag="office">职场办公</button>
+      <button class="chip" data-tag="food">美食生活</button>
+      <button class="chip" data-tag="tech">科技数码</button>
+    </div>
+
+    <div class="cards" id="cards">
+      <article class="card" data-tag="city">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=80" alt="城市高楼与车流穿梭的黄昏空镜短视频素材">
+          <span class="badge-tag">4K</span>
+        </div>
+        <div class="card-body">
+          <h3>黄昏城市车流延时空镜</h3>
+          <p class="meta">城市空镜 · 00:18 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="128">♡ <span>128</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="nature">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="晨雾中的森林与光线穿透树叶的自然风光短视频素材">
+          <span class="badge-tag">4K</span>
+        </div>
+        <div class="card-body">
+          <h3>晨雾森林光线穿透空镜</h3>
+          <p class="meta">自然风光 · 00:24 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="96">♡ <span>96</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="office">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80" alt="团队在办公室讨论方案的职场办公短视频素材">
+          <span class="badge-tag">1080P</span>
+        </div>
+        <div class="card-body">
+          <h3>团队会议讨论工作场景</h3>
+          <p class="meta">职场办公 · 00:15 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="74">♡ <span>74</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="food">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="餐桌上的美食俯拍与热气升腾的生活短视频素材">
+          <span class="badge-tag">4K</span>
+        </div>
+        <div class="card-body">
+          <h3>餐桌美食俯拍与热气</h3>
+          <p class="meta">美食生活 · 00:12 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="112">♡ <span>112</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="tech">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="电路板与数据流动感的科技数码短视频素材">
+          <span class="badge-tag">4K</span>
+        </div>
+        <div class="card-body">
+          <h3>电路板微距科技质感</h3>
+          <p class="meta">科技数码 · 00:20 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="88">♡ <span>88</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="city">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=80" alt="夜间城市霓虹灯与街道倒影的城市夜色短视频素材">
+          <span class="badge-tag">1080P</span>
+        </div>
+        <div class="card-body">
+          <h3>夜色霓虹街道倒影</h3>
+          <p class="meta">城市空镜 · 00:16 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="65">♡ <span>65</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="nature">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="海边浪花拍打沙滩的自然风光短视频素材">
+          <span class="badge-tag">4K</span>
+        </div>
+        <div class="card-body">
+          <h3>海浪拍岸慢动作</h3>
+          <p class="meta">自然风光 · 00:22 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="134">♡ <span>134</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="tech">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80" alt="数据代码屏幕与键盘输入的科技办公短视频素材">
+          <span class="badge-tag">1080P</span>
+        </div>
+        <div class="card-body">
+          <h3>代码屏幕与键盘敲击</h3>
+          <p class="meta">科技数码 · 00:14 · 可商用</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="51">♡ <span>51</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="advantage">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Why Us</div>
+      <h2>为什么创作者愿意把拾光素材当作主力短视频素材网站</h2>
+      <p>素材是否好用，取决于检索效率与授权清晰度。我们把这两件事放在最前面，让下载动作尽量短，让授权说明尽量直白。</p>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="ico">◎</div>
+        <h3>授权标注到条</h3>
+        <p>每条短视频素材都明确标注“可商用”“需署名”“仅个人”之一，下载前即可判断可用范围，避免二次返工与版权纠纷。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">⚡</div>
+        <h3>标签检索更快</h3>
+        <p>题材、景别、色调、时长四层标签交叉筛选，输入“空镜 冷调 15 秒”即可直达目标素材，比关键词盲搜更省时间。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">▣</div>
+        <h3>多规格同源输出</h3>
+        <p>同一条素材提供 4K、1080P 与竖屏 9:16 三种封装，横屏与竖屏项目可直接取用，无需再自行裁切与转码。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="scenes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Scenes</div>
+      <h2>典型使用场景：从短视频日常更新到毕业设计</h2>
+      <p>不同人群对短视频素材的需求侧重不同，下面四类场景是平台上复用率最高的用法。</p>
+    </div>
+    <div class="scene-grid">
+      <div class="scene">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=400&q=80" alt="手机拍摄与短视频创作内容的场景">
+        <div class="scene-txt">
+          <h3>自媒体日常更新</h3>
+          <p>口播类账号大量需要过渡空镜与氛围镜头，用 3 至 5 秒的城市、自然素材衔接，可显著提升成片的完整度。</p>
+        </div>
+      </div>
+      <div class="scene">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80" alt="品牌运营团队查看数据与素材计划的办公场景">
+        <div class="scene-txt">
+          <h3>品牌社媒运营</h3>
+          <p>节日与新品节点对素材需求量集中，运营可按标签批量收集选题，再结合自有产品镜头完成二次创作。</p>
+        </div>
+      </div>
+      <div class="scene">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=400&q=80" alt="课堂上学生使用笔记本电脑进行视频剪辑的场景">
+        <div class="scene-txt">
+          <h3>高校课程与毕设</h3>
+          <p>影视、广告与数字媒体专业作业常受限于拍摄条件，站内素材适用于课程短片、纪录片混剪等练习。</p>
+        </div>
+      </div>
+      <div class="scene">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=400&q=80" alt="小型团队进行产品演示与宣讲的商务场景">
+        <div class="scene-txt">
+          <h3>企业宣传与培训</h3>
+          <p>内部培训课件、产品发布短片需要大量中性空镜，为避免版权风险，采用授权清晰的可商用素材是更稳妥的选择。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Guide</div>
+      <h2>在免费的短视频素材网站高效取素材的四步法</h2>
+      <p>把检索动作标准化，能把一条素材的获取时间压缩到一分钟以内。</p>
+    </div>
+    <div class="article-box">
+      <p><strong>第一步：先定景别，再定内容。</strong>打开素材库后不要急着输入关键词，先在分类标签里锁定题材，例如“城市空镜”，再通过卡片封面判断景别是否匹配你的分镜需求。大远景适合开场铺垫，中景与特写更适合叙述节奏的推进。</p>
+      <p><strong>第二步：确认授权标注。</strong>每条短视频素材的元信息里都写明了授权方式，标注“可商用”的素材适合品牌与商业项目，“需署名”的素材需要在片尾或简介中保留来源信息。企业项目建议只用“可商用”条目，减少后续核验成本。</p>
+      <p><strong>第三步：挑选封装规格。</strong>横屏项目直接选 16:9 的 1080P 或 4K；竖屏短视频平台则可直接取用 9:16 版本，避免二次裁切导致的构图丢失。下载前留意帧率，动作类镜头优先选择 60fps 以保证慢放观感。</p>
+      <p><strong>第四步：建立个人素材夹。</strong>浏览时对满意的短视频素材点击收藏，页面会保留收藏状态，方便你在同一选题批次内统一整理。对于需要长期复用的系列素材，建议按项目名建立分组，并记录下载日期与授权类型。</p>
+      <p>最后提醒：素材是创作的放大器，不是叙事的替代品。先把脚本与分镜写清楚，再带着明确需求到素材库里检索，往往比漫无目的地刷素材更快找到合适的那一条。</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2>关于短视频素材下载的常见问题</h2>
+      <p>点击问题即可展开答案，内容涉及授权、画质与使用方式。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这些短视频素材真的可以免费下载吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>平台在下载环节不收取费用，也不需要绑定支付方式。部分高规格素材标注为“需署名”，使用条件是在成片中保留来源信息，这属于使用规则而非收费项。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">下载的短视频素材能用于商业项目吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>标注“可商用”的条目可用于广告投放、电商详情页、企业宣传片等商业用途；标注“仅个人”的条目请勿用于任何商业场景。具体说明以每条素材页的授权标注为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">素材画质和帧率有哪些选择？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>多数素材提供 4K 与 1080P 两种分辨率，帧率为 25fps、30fps 或 60fps。慢动作镜头一般提供 60fps 源文件，方便后期做变速处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">竖屏短视频平台能用横屏素材改编吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可以，但会损失两侧画面。优先在素材库里筛选 9:16 封装版本，能够保留原始构图；若确实需要横改竖，建议采用局部放大或上下留白的设计方式，避免画面被切割得过于局促。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">素材更新频率如何？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>工作日每日新增约 200 条，节假日前会补充时令与节日相关题材。订阅邮件提醒后，可以第一时间收到本周热门素材清单。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="subscribe">
+      <div>
+        <h2>订阅每周短视频素材精选</h2>
+        <p>每周一发送 10 条高质量无版权素材推荐，附简要使用建议。</p>
+      </div>
+      <form class="sub-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址">
+        <button type="submit">立即订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>拾光素材</h4>
+        <p class="foot-about">拾光素材是一个专注短视频剪辑的免费的短视频素材网站，提供无版权可商用的高清视频素材下载，帮助创作者用更低的成本完成更好的作品。</p>
+      </div>
+      <div>
+        <h4>素材分类</h4>
+        <ul>
+          <li><a href="#library">城市空镜素材</a></li>
+          <li><a href="#library">自然风光素材</a></li>
+          <li><a href="#library">职场办公素材</a></li>
+          <li><a href="#library">美食生活素材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热门推荐</a></li>
+          <li><a href="#advantage">平台优势</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#guide">下载指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">授权说明</a></li>
+          <li><a href="#faq">画质与帧率</a></li>
+          <li><a href="#faq">使用规范</a></li>
+          <li><a href="#faq">联系与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 拾光素材 · 免费的短视频素材网站</span>
+      <span>内容更新于 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.textContent = '☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var filters = document.getElementById('filters');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    var tag = btn.dataset.tag;
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (tag === 'all' || card.dataset.tag === tag);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    var tip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('div');
+        tip.id = 'emptyTip';
+        tip.className = 'empty-tip';
+        tip.textContent = '该分类下暂无素材，请尝试其他标签。';
+        document.getElementById('cards').appendChild(tip);
+      }
+    } else if(tip){
+      tip.remove();
+    }
+  });
+
+  /* 点赞 + 收藏 */
+  document.getElementById('cards').addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var n = parseInt(like.dataset.likes, 10);
+      var span = like.querySelector('span');
+      if(like.classList.toggle('liked')){
+        n += 1;
+        like.firstChild.nodeValue = '♥ ';
+        showToast('已点赞，感谢你的支持');
+      } else {
+        n -= 1;
+        like.firstChild.nodeValue = '♡ ';
+      }
+      like.dataset.likes = n;
+      span.textContent = n;
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      if(fav.classList.toggle('faved')){
+        fav.textContent = '★ 已收藏';
+        showToast('已加入收藏夹，可稍后统一整理');
+      } else {
+        fav.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(el){
+      el.classList.remove('open');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 订阅提示 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，下周一为你发送精选素材');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
