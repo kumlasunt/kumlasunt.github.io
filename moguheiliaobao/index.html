@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇黑料爆料大赛_黑料爆料大赛_蘑菇黑料展示_黑料吃瓜</title>
+<meta name="description" content="蘑菇黑料爆料大赛官方平台，汇集黑料爆料大赛赛程安排、黑料吃瓜展示榜与网友热门爆料，提供爆料提交入口与大赛规则说明。">
+<meta name="keywords" content="蘑菇黑料爆料大赛,黑料爆料大赛,蘑菇黑料,黑料爆料,黑料吃瓜">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="蘑菇黑料爆料大赛_黑料爆料大赛_蘑菇黑料展示_黑料吃瓜">
+<meta property="og:description" content="蘑菇黑料爆料大赛官方平台，汇集赛程安排、黑料吃瓜展示榜与网友热门爆料。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蘑菇黑料爆料大赛",
+  "url": "https://example.com/",
+  "description": "蘑菇黑料爆料大赛官方平台，汇集赛程、展示榜与网友热门爆料，提供爆料提交入口。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蘑菇黑料爆料大赛",
+  "url": "https://example.com/",
+  "foundingDate": "2021-03-18",
+  "description": "蘑菇黑料爆料大赛是由网友共建的爆料赛事平台，持续发布赛程、展示榜与评审规则。",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "hello@example.com",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3c2a9e;
+  --brand-2:#6c4df0;
+  --brand-3:#a78bfa;
+  --accent:#f2a03d;
+  --ink:#1b1730;
+  --ink-2:#4a4560;
+  --line:#e3e0ef;
+  --bg:#f6f5fc;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,42,158,.10);
+  --shadow-lg:0 18px 44px rgba(60,42,158,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--ink);
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(108,77,240,.35);
+}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.main-nav ul{display:flex;gap:.35rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(108,77,240,.10);color:var(--brand);text-decoration:none}
+.main-nav a.is-active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 16px rgba(108,77,240,.28)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 620px at 78% -10%,rgba(242,160,61,.35),transparent 60%),
+             linear-gradient(135deg,#2b1e78 0%,var(--brand) 40%,#5b3fd6 100%);
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd28a;position:relative;white-space:nowrap}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e5ddff;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:0;border-radius:12px;padding:.8rem 1.4rem;font-size:.98rem;font-weight:700;
+  font-family:inherit;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a1a00;box-shadow:0 10px 24px rgba(242,160,61,.4)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(242,160,61,.55)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.6rem;color:#ffd28a;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#cfc5ff}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);
+  box-shadow:0 24px 60px rgba(15,8,50,.4);
+}
+.hero-card img{border-radius:16px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;padding:.8rem .3rem .1rem;font-size:.88rem;color:#ded5ff;gap:.6rem}
+.badge{
+  display:inline-block;background:rgba(242,160,61,.9);color:#2a1a00;
+  font-size:.75rem;font-weight:800;padding:.18rem .6rem;border-radius:999px;
+}
+
+/* Sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:720px;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem);line-height:1.3;margin:0 0 .7rem}
+.sec-head p{color:var(--ink-2);margin:0;font-size:1rem}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand-2);background:rgba(108,77,240,.10);padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+.bg-white{background:var(--bg-2)}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:1.4rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(108,77,240,.4)}
+.card:hover img{transform:scale(1.04)}
+.card .thumb{overflow:hidden;aspect-ratio:16/10;background:#eae7f8}
+.card .thumb img{width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .35s ease}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.tagset{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.76rem;font-weight:700;color:var(--brand);background:rgba(108,77,240,.10);
+  padding:.18rem .6rem;border-radius:999px;border:1px solid rgba(108,77,240,.18);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.18s;
+}
+.like-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.like-btn.is-liked{background:rgba(108,77,240,.12);border-color:var(--brand-2);color:var(--brand)}
+.save-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.18s;
+}
+.save-btn:hover{border-color:var(--accent);color:#a4650a}
+.save-btn.is-saved{background:rgba(242,160,61,.16);border-color:var(--accent);color:#a4650a}
+
+/* Filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.7rem;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:14px;padding:.8rem .9rem;box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 220px;display:flex;align-items:center;gap:.5rem;background:#f3f1fb;border-radius:10px;padding:.1rem .7rem;border:1px solid transparent;transition:.2s}
+.search-box:focus-within{border-color:var(--brand-3);background:#fff}
+.search-box input{
+  flex:1;border:0;background:transparent;padding:.62rem .2rem;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.is-active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.result-hint{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+.empty-note{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  background:var(--bg-2);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Schedule timeline */
+.timeline{position:relative;display:grid;gap:1.1rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--brand-3))}
+.tl-item{
+  position:relative;background:var(--bg-2);border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1.2rem;transition:.2s;
+}
+.tl-item:hover{box-shadow:var(--shadow);border-color:rgba(108,77,240,.35)}
+.tl-item::before{
+  content:"";position:absolute;left:-1.5rem;top:1.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(108,77,240,.14);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.05rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.tl-date{font-size:.8rem;font-weight:800;color:var(--brand);background:rgba(108,77,240,.10);padding:.12rem .55rem;border-radius:999px}
+.tl-item p{margin:.2rem 0 .7rem;font-size:.93rem;color:var(--ink-2)}
+.tl-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#f7f5ff}
+
+/* Quiz / entry */
+.entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.entry-form{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.entry-form label{display:block;font-size:.88rem;font-weight:700;margin:.9rem 0 .35rem}
+.entry-form input,.entry-form select,.entry-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.68rem .8rem;
+  font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfaff;transition:.18s;
+}
+.entry-form input:focus,.entry-form textarea:focus,.entry-form select:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 4px rgba(108,77,240,.12)}
+.entry-form textarea{min-height:110px;resize:vertical}
+.form-msg{display:none;margin-top:.9rem;font-size:.88rem;font-weight:600;color:#1f7a4d;background:rgba(31,122,77,.10);border:1px solid rgba(31,122,77,.25);border-radius:10px;padding:.6rem .8rem}
+.form-msg.show{display:block}
+.side-list{display:grid;gap:1rem}
+.side-card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.side-card h3{margin:0 0 .5rem;font-size:1.05rem}
+.side-card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.rule-list{display:grid;gap:.6rem}
+.rule-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+.rule-list li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;
+  background:rgba(108,77,240,.12);color:var(--brand);font-size:.8rem;font-weight:900;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:var(--bg-2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q .icon{
+  flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:rgba(108,77,240,.12);color:var(--brand);font-weight:900;font-size:1rem;transition:transform .22s ease;
+}
+.faq-item.is-open .faq-q .icon{transform:rotate(45deg);background:var(--brand-2);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.15rem;font-size:.94rem;color:var(--ink-2)}
+
+/* Footer */
+.site-footer{
+  background:linear-gradient(160deg,#211a4d,#2f2378 60%,#3c2a9e);
+  color:#d8d0ff;padding:clamp(2.6rem,5vw,3.6rem) 0 1.5rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#c3b8f5}
+.site-footer ul{display:grid;gap:.45rem}
+.site-footer a{color:#d8d0ff;font-size:.9rem}
+.site-footer a:hover{color:#ffd28a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#b3a7ea;
+}
+
+/* Back to top & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(60,42,158,.4);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translateX(-50%) translateY(14px);
+  background:#1b1730;color:#fff;border-radius:12px;padding:.7rem 1.2rem;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;visibility:hidden;transition:.25s ease;z-index:200;
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .entry-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 1rem 1rem;display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero{padding-top:2.4rem}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{padding:.7rem}
+  .sec-head{margin-bottom:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蘑菇黑料爆料大赛首页">
+      <span class="mark" aria-hidden="true">蘑</span>
+      <span>蘑菇黑料爆料大赛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#field">赛程</a></li>
+        <li><a href="#works">展示榜</a></li>
+        <li><a href="#entry">投稿入口</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 冬季赛 · 进行中</span>
+        <h1 id="hero-title">蘑菇黑料爆料大赛<em>全民吃瓜</em>舞台</h1>
+        <p class="lead">蘑菇黑料爆料大赛是一场面向所有网友开放的内容共创赛事。这里汇聚真实度更高的爆料线、清晰的赛程安排、公开的展示榜与可查的评审规则，让每一次黑料吃瓜都有据可循。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">立即投稿爆料</a>
+          <a class="btn btn-ghost" href="#works">查看展示榜</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8,642</strong><span>累计投稿条数</span></div>
+          <div><strong>36</strong><span>已开放赛区</span></div>
+          <div><strong>12</strong><span>专业评审席位</span></div>
+          <div><strong>94%</strong><span>规则公开度</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=70" alt="蘑菇黑料爆料大赛评审团在现场讨论参赛爆料内容" loading="lazy">
+        <figcaption class="cap"><span>冬季赛评审现场</span><span>2026-12-24 更新</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Field / 赛程 -->
+  <section id="field" aria-labelledby="field-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">赛程安排</span>
+        <h2 id="field-title">蘑菇黑料爆料大赛冬季赛四个阶段</h2>
+        <p>从线索征集到终审公示，蘑菇黑料爆料大赛把每个关键节点都摆在明面上。参赛者可以对照时间线安排自己的爆料节奏，避免错过提交窗口。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <h3><span class="tl-date">12.01 – 12.08</span>线索征集期</h3>
+          <p>平台全面开放投稿通道，网友可就身边真实发生的争议事件提交线索摘要。此阶段重点在于题材广度，蘑菇黑料爆料大赛鼓励跨行业、跨地域的素材补充。</p>
+          <div class="tl-actions">
+            <button class="mini-btn" data-copy="https://example.com/#field">复制赛程链接</button>
+            <button class="mini-btn" data-like>点赞 128</button>
+          </div>
+        </article>
+        <article class="tl-item">
+          <h3><span class="tl-date">12.09 – 12.17</span>核验与补充期</h3>
+          <p>评审组会就时间、地点、往来记录等要素逐条回访，参赛者需在截止前补齐佐证材料。核验环节决定了黑料爆料大赛的成色，也直接影响最终排位。</p>
+          <div class="tl-actions">
+            <button class="mini-btn" data-copy="https://example.com/#field">复制赛程链接</button>
+            <button class="mini-btn" data-like>点赞 206</button>
+          </div>
+        </article>
+        <article class="tl-item">
+          <h3><span class="tl-date">12.18 – 12.26</span>展示与互评期</h3>
+          <p>通过核验的稿件进入展示榜，公开接受网友阅读与理性点评。蘑菇黑料展示区支持按热度、时间和题材筛选，也允许读者对存疑之处留言质询。</p>
+          <div class="tl-actions">
+            <button class="mini-btn" data-copy="https://example.com/#works">复制展示榜链接</button>
+            <button class="mini-btn" data-like>点赞 342</button>
+          </div>
+        </article>
+        <article class="tl-item">
+          <h3><span class="tl-date">12.27 – 12.31</span>终审与公示期</h3>
+          <p>终审结合内容完整性、佐证充分度与表达水准三项指标打分，榜单与评审意见同步公开。对结果有异议的，可通过页面底部的反馈入口提交说明。</p>
+          <div class="tl-actions">
+            <button class="mini-btn" data-copy="https://example.com/#faq">复制评审说明</button>
+            <button class="mini-btn" data-like>点赞 419</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works / 展示榜 -->
+  <section id="works" class="bg-white" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">黑料展示榜</span>
+        <h2 id="works-title">本期热门黑料爆料精选</h2>
+        <p>下面这些稿件均已通过初步核验，进入蘑菇黑料爆料大赛的公开展示阶段。你可以用关键词搜索或按题材筛选，快速找到感兴趣的内容。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c4df0" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索爆料</label>
+          <input id="searchInput" type="search" placeholder="搜索爆料关键词，如 直播、代购、打榜…" autocomplete="off">
+        </div>
+        <div class="chips" id="tagChips" role="group" aria-label="按题材筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="直播">直播</button>
+          <button class="chip" data-tag="消费">消费</button>
+          <button class="chip" data-tag="职场">职场</button>
+          <button class="chip" data-tag="社群">社群</button>
+          <button class="chip" data-tag="线下">线下</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 6 条爆料，当前显示全部。</p>
+
+      <div class="cards" id="workGrid">
+        <article class="card" data-tag="直播" data-text="直播间 福袋 抽奖 规则 变动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="网友整理的直播间福袋抽奖规则变动截图" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagset"><span class="tag">直播</span><span class="tag">核验通过</span></div>
+            <h3>福袋抽奖规则深夜改动，参与用户直呼看不懂</h3>
+            <p>多名参与者反映，某直播间在开奖前两小时修改了福袋门槛，且未做置顶说明，相关截图已在展示区完成比对。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>赞 <span>268</span></button>
+              <button class="save-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费" data-text="代购 拼团 退款 拖延">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=70" alt="代购拼团退款聊天记录整理而成的爆料图" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagset"><span class="tag">消费</span><span class="tag">热榜第 2</span></div>
+            <h3>拼团代购退款拖延，聊天记录时间线被还原</h3>
+            <p>投稿者整理了三周的沟通记录，指出对方多次承诺退款却反复推后。蘑菇黑料爆料大赛评审已核对其中的时间节点。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>赞 <span>214</span></button>
+              <button class="save-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="职场" data-text="试用期 加班 考勤 承诺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="职场加班考勤承诺不一致的办公室场景照片" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagset"><span class="tag">职场</span><span class="tag">核验通过</span></div>
+            <h3>入职承诺与考勤安排对不上，试用期员工集体吐槽</h3>
+            <p>若⼲名员工在不同渠道描述了相似的排班变化，稿件以排班表与通知公告作对照，呈现问题出现的时间脉络。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>赞 <span>157</span></button>
+              <button class="save-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社群" data-text="打榜 粉丝 集资 账目">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="粉丝社群打榜集资账目明细的整理截图" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagset"><span class="tag">社群</span><span class="tag">讨论度高</span></div>
+            <h3>打榜集资账目长期不公开，群成员要求对账</h3>
+            <p>投稿者汇总了数月内的收款截图与支出说明，指出明细缺失。展示区已有读者就数据口径提出补充意见。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>赞 <span>193</span></button>
+              <button class="save-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="线下" data-text="培训 课程 退费 宣传">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=70" alt="线下培训课程宣传与实际安排不符的报名现场" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagset"><span class="tag">线下</span><span class="tag">核验通过</span></div>
+            <h3>课程宣传与实际安排有出入，退费流程被指模糊</h3>
+            <p>学员提供的报名须知与课表存在多处不一致，退费条款表述含糊。线索已交由评审组比对原始宣传页。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>赞 <span>121</span></button>
+              <button class="save-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费 直播" data-text="直播 带货 价格 比价">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="直播带货价格比价数据的电脑屏幕照片" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagset"><span class="tag">消费</span><span class="tag">直播</span></div>
+            <h3>直播间宣称的限时低价，与日常售价相差无几</h3>
+            <p>投稿者记录了两周的页面价格变化，形成一份连续比价表，为蘑菇黑料展示区提供了可复核的数据基础。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like>赞 <span>236</span></button>
+              <button class="save-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的爆料，换个关键词或切换到“全部”试试。</p>
+    </div>
+  </section>
+
+  <!-- Entry -->
+  <section id="entry" aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">投稿入口</span>
+        <h2 id="entry-title">如何参加蘑菇黑料爆料大赛</h2>
+        <p>投稿只需三步：选择题材、填写线索摘要、补充可核验的关键信息。评审会在三个工作日内给出是否进入核验期的反馈。</p>
+      </div>
+      <div class="entry-grid">
+        <form class="entry-form" id="entryForm" novalidate>
+          <h3 style="margin:0 0 .2rem;font-size:1.15rem">在线提交爆料线索</h3>
+          <label for="nick">投稿昵称</label>
+          <input id="nick" name="nick" type="text" placeholder="例如：蘑菇老客" required>
+          <label for="cat">题材分类</label>
+          <select id="cat" name="cat">
+            <option value="直播">直播相关</option>
+            <option value="消费">消费与交易</option>
+            <option value="职场">职场经历</option>
+            <option value="社群">社群运营</option>
+            <option value="线下">线下活动</option>
+          </select>
+          <label for="summary">线索摘要</label>
+          <textarea id="summary" name="summary" placeholder="请用 100 字以内描述事件经过、发生时间与关键节点，便于评审快速判断。" required></textarea>
+          <button class="btn btn-primary" type="submit" style="margin-top:1.1rem">提交线索</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+        <div class="side-list">
+          <div class="side-card">
+            <h3>评审关注的四件事</h3>
+            <ul class="rule-list" style="margin-top:.6rem">
+              <li>事件时间线是否清晰完整</li>
+              <li>关键节点是否有可复核材料</li>
+              <li>表达是否克制、避免人身攻击</li>
+              <li>是否已做必要的隐私遮蔽处理</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>蘑菇黑料爆料大赛的底线</h3>
+            <p>大赛鼓励的是事实呈现与理性追问，不欢迎未经核实的猜测、恶意引导和隐私曝光。任何被判定为捏造的投稿都会退出评选，并在规则公示中留下记录。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于黑料爆料大赛的常见疑问</h2>
+        <p>下面整理了投稿者与读者最常问的几类问题，若仍有疑问，可通过页脚的联系方式反馈。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参加蘑菇黑料爆料大赛需要付费吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。蘑菇黑料爆料大赛的投稿、展示与评审环节均免费开放，也不存在所谓的“冲刺名额”与“加急通道”。任何以大赛名义收取费用的行为都与平台无关。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿后多久能看到结果？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常在三个工作日内完成初筛并反馈。进入核验期的稿件会收到补充材料提示，通过核验后将出现在展示榜，并进入当期的黑料展示排序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以提供群聊截图或录屏吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以提供，但需要自行完成隐私处理：遮挡真实姓名、手机号、住址与头像。评审组只关注与事件本身相关的信息，过度曝光的材料不会被采信。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对展示榜排序有异议怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在对应稿件下方提交说明，或通过页脚的反馈入口联系评审组。异议会在公示期内统一复核，复核结论与理由一并公开，确保黑料爆料大赛的评审过程透明可查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蘑菇黑料爆料大赛与黑料吃瓜的区别是什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>黑料吃瓜更偏向即时浏览与讨论，而蘑菇黑料爆料大赛强调投稿、核验、展示、评审的完整闭环。前者是阅读方式，后者是内容生产与筛选机制，两者互为补充。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4 id="footer-title">蘑菇黑料爆料大赛</h4>
+        <p>以事实为底线的内容共创赛事平台，持续发布赛程、展示榜与评审说明，让蘑菇黑料爆料大赛的每一个环节都可以被复核。</p>
+        <p>关键词：蘑菇黑料爆料大赛、黑料爆料大赛、蘑菇黑料、黑料吃瓜</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#field">赛程安排</a></li>
+          <li><a href="#works">黑料展示榜</a></li>
+          <li><a href="#entry">投稿入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="#entry">投稿与合作入口</a></li>
+          <li><a href="#faq">评审规则说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑菇黑料爆料大赛 · 内容仅供展示与讨论</span>
+      <span>更新日期：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+
+  /* 点击导航后收起（移动端） */
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 滚动高亮导航 */
+  var sections = ['top','field','works','entry','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(l){
+            l.classList.toggle('is-active', l.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 展示榜：搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tag') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    var tagLabel = activeTag === 'all' ? '全部题材' : activeTag + '题材';
+    resultHint.textContent = '共 ' + cards.length + ' 条爆料，当前筛选：' + tagLabel +
+      (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，匹配 ' + shown + ' 条。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchDebounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchDebounce);
+    searchDebounce = setTimeout(applyFilter, 160);
+  });
+
+  /* ---------- 点赞数字变化 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-like]');
+    if(!btn) return;
+    var liked = btn.classList.toggle('is-liked');
+    var span = btn.querySelector('span');
+    if(span){
+      var n = parseInt(span.textContent, 10);
+      if(!isNaN(n)) span.textContent = liked ? n + 1 : n - 1;
+    } else {
+      var m = btn.textContent.match(/(\d+)/);
+      if(m){
+        var cur = parseInt(m[1], 10);
+        btn.textContent = (liked ? '已赞 ' : '点赞 ') + (liked ? cur + 1 : cur - 1);
+      }
+    }
+    showToast(liked ? '已为这条爆料点赞' : '已取消点赞');
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-save]');
+    if(!btn) return;
+    var saved = btn.classList.toggle('is-saved');
+    btn.textContent = saved ? '已收藏' : '收藏';
+    btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy]');
+    if(!btn) return;
+    var url = btn.getAttribute('data-copy');
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* ---------- 投稿表单反馈 ---------- */
+  var form = document.getElementById('entryForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nick = document.getElementById('nick').value.trim();
+    var summary = document.getElementById('summary').value.trim();
+    if(nick.length < 2){
+      formMsg.textContent = '请填写至少 2 个字的投稿昵称。';
+      formMsg.style.color = '#a8323a';
+      formMsg.style.background = 'rgba(168,50,58,.08)';
+      formMsg.style.borderColor = 'rgba(168,50,58,.25)';
+      formMsg.classList.add('show');
+      return;
+    }
+    if(summary.length < 15){
+      formMsg.textContent = '线索摘要请不少于 15 个字，便于评审了解事件脉络。';
+      formMsg.style.color = '#a8323a';
+      formMsg.style.background = 'rgba(168,50,58,.08)';
+      formMsg.style.borderColor = 'rgba(168,50,58,.25)';
+      formMsg.classList.add('show');
+      return;
+    }
+    formMsg.style.color = '#1f7a4d';
+    formMsg.style.background = 'rgba(31,122,77,.10)';
+    formMsg.style.borderColor = 'rgba(31,122,77,.25)';
+    formMsg.textContent = '感谢投稿！你的线索已进入蘑菇黑料爆料大赛初筛队列，评审组将在三个工作日内反馈。';
+    formMsg.classList.add('show');
+    form.reset();
+    showToast('投稿已提交');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始化筛选提示 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
